@@ -1,6 +1,8 @@
 package Basic
 
 object BasicExample extends App{
-  println("scala is functional programming")
-
+  def add(a:Int,b:Int):Int ={
+    a+b
+  }
+  println(BasicExample.add(10,20))
 }
