@@ -5,4 +5,5 @@ object BasicExample extends App{
     a+b
   }
   println(BasicExample.add(10,20))
+  println("answer solved")
 }
